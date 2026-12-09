@@ -6,10 +6,58 @@
 	<title>Laurie Anderson</title>
 	<link rel="stylesheet"href="style.css">
 
+	<style>
+		* { 
+			margin: 0; 
+			box-sizing: border-box;
+		}
+		body > * { 
+		outline: 1px solid fuchsia;
+		min-height: 100vh;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+
+	#fixed{
+		position:fixed;
+		top:0; left:0;
+		width: 100%;
+		justify-content: space-between;
+		padding: 10vh;
+	}
+	/* scroll is fucked TO-DO */
+	body{scroll-snap-type: y mandatory;}
+	body > * { scroll-snap-align: start;}
+
+	/* style grephique */
+	body > * { font-size: 8vw;}
+
+	#fixed{ font-size: italic;}
+	section:nth-of-type(1) { background: pink;color: aqua;}
+	section:nth-of-type(2) { background: lightcoral;color: brown;}
+	section:nth-of-type(3) { background: turquoise;color: blue;}
+	section:nth-of-type(4) { background: lightblue;color: darkorange;}
+	section:nth-of-type(5) { background: peachpuff;color: chartreuse;}
+
+
+
+	</style>
+
 </head> 
 <body>
+	<div id="fixed">
+		<h1>Is it</h1>
+		<h1>enough?</h1>
+		</div>
+		<section><h1>complicated</h1></section>
+		<section><h1>simple</h1></section>
+		<section><h1>crazy</h1></section>
+		<section><h1>beautiful</h1></section>
+		<section><h1>stupid</h1></section>
 
-	<h1>Laurie Anderson</h1>
+	<!-- <h1>Laurie Anderson</h1>
 	<ul>
 		
 		<li>Is it <b>complicated </b> enough?</li>
@@ -18,7 +66,7 @@
 		<li>Is it <b>beautiful</b> enough? </li>
 		<li>Is it <b>stupid</b> enough?</li>
 	</ul>
-	
+	 -->
 
 
 
